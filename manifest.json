@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "SILive Unblur",
+  "version": "1.0.0",
+  "description": "Removes CSS blur from article content already rendered on silive.com.",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://silive.com/*",
+    "https://www.silive.com/*"
+  ],
+  "action": {
+    "default_title": "SILive Unblur",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://silive.com/*",
+        "https://www.silive.com/*"
+      ],
+      "css": [
+        "unblur.css"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}

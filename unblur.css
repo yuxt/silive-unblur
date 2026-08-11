@@ -1,0 +1,8 @@
+html.silive-unblur-enabled .article__paragraph--blur,
+html.silive-unblur-enabled .article__paragraph--blur * {
+  -webkit-filter: none !important;
+  filter: none !important;
+  -webkit-user-select: text !important;
+  user-select: text !important;
+  cursor: text !important;
+}
